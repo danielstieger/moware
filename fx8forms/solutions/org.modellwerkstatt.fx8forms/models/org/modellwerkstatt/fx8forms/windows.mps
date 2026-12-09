@@ -15546,7 +15546,7 @@
                                               <ref role="3cqZAo" node="3u$lBI4bWkn" resolve="it" />
                                             </node>
                                             <node concept="2OwXpG" id="2o7h3aEbyw5" role="2OqNvi">
-                                              <ref role="2Oxat5" to="28jr:6dnXV8mHmmD" resolve="conclusionHashCode" />
+                                              <ref role="2Oxat5" to="28jr:6dnXV8mHmmD" resolve="conclusionName" />
                                             </node>
                                           </node>
                                           <node concept="2OqwBi" id="2o7h3aElQdG" role="37wK5m">
@@ -15623,20 +15623,12 @@
                   </node>
                 </node>
               </node>
-              <node concept="2OqwBi" id="3puWk9zT06J" role="3clFbw">
-                <node concept="liA8E" id="3puWk9zT0cC" role="2OqNvi">
-                  <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
-                  <node concept="2OqwBi" id="3puWk9zT030" role="37wK5m">
-                    <node concept="37vLTw" id="3puWk9zT00V" role="2Oq$k0">
-                      <ref role="3cqZAo" node="3u$lBI4bWkn" resolve="it" />
-                    </node>
-                    <node concept="2OwXpG" id="3puWk9zT04d" role="2OqNvi">
-                      <ref role="2Oxat5" to="28jr:3Rw9V4pLec0" resolve="hotkey" />
-                    </node>
-                  </node>
+              <node concept="2OqwBi" id="3puWk9zT030" role="3clFbw">
+                <node concept="37vLTw" id="3puWk9zT00V" role="2Oq$k0">
+                  <ref role="3cqZAo" node="3u$lBI4bWkn" resolve="it" />
                 </node>
-                <node concept="Xl_RD" id="3puWk9zT0eJ" role="2Oq$k0">
-                  <property role="Xl_RC" value="UPD" />
+                <node concept="liA8E" id="1E8mEKdlZD5" role="2OqNvi">
+                  <ref role="37wK5l" to="28jr:1E8mEKbjX_q" resolve="isUpdateConclusion" />
                 </node>
               </node>
             </node>
@@ -15749,7 +15741,7 @@
                                                   <ref role="3cqZAo" node="3u$lBI4bWkn" resolve="it" />
                                                 </node>
                                                 <node concept="2OwXpG" id="4LNQ1dLm5GO" role="2OqNvi">
-                                                  <ref role="2Oxat5" to="28jr:6dnXV8mHmmD" resolve="conclusionHashCode" />
+                                                  <ref role="2Oxat5" to="28jr:6dnXV8mHmmD" resolve="conclusionName" />
                                                 </node>
                                               </node>
                                               <node concept="2OqwBi" id="4LNQ1dLm5GP" role="37wK5m">
