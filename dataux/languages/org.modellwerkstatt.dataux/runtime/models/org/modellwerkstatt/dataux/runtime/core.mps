@@ -5518,6 +5518,62 @@
     </node>
     <node concept="2tJIrI" id="nxkZWAFkBm" role="jymVt" />
     <node concept="2tJIrI" id="nxkZWADrNx" role="jymVt" />
+    <node concept="3clFb_" id="4zmP_8vtmZS" role="jymVt">
+      <property role="TrG5h" value="getParentController" />
+      <node concept="3clFbS" id="4zmP_8vtmZT" role="3clF47">
+        <node concept="3cpWs6" id="4zmP_8vtmZU" role="3cqZAp">
+          <node concept="37vLTw" id="4zmP_8vtmZV" role="3cqZAk">
+            <ref role="3cqZAo" node="3972coxdH7A" resolve="parentcontroller" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="4zmP_8vtmZW" role="1B3o_S" />
+      <node concept="3uibUv" id="4zmP_8vtmZX" role="3clF45">
+        <ref role="3uigEE" node="3972coxdGQG" resolve="SelectionController" />
+      </node>
+    </node>
+    <node concept="3clFb_" id="4zmP_8vtmZY" role="jymVt">
+      <property role="TrG5h" value="getBoundToType" />
+      <node concept="3clFbS" id="4zmP_8vtmZZ" role="3clF47">
+        <node concept="3cpWs6" id="4zmP_8vtn00" role="3cqZAp">
+          <node concept="37vLTw" id="4zmP_8vtn01" role="3cqZAk">
+            <ref role="3cqZAo" node="3972coxdH7G" resolve="boundToType" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="4zmP_8vtn02" role="1B3o_S" />
+      <node concept="3uibUv" id="4zmP_8vtn03" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Class" resolve="Class" />
+      </node>
+    </node>
+    <node concept="3clFb_" id="4zmP_8vtn04" role="jymVt">
+      <property role="TrG5h" value="getBoundToProperty" />
+      <node concept="3clFbS" id="4zmP_8vtn05" role="3clF47">
+        <node concept="3cpWs6" id="4zmP_8vtn06" role="3cqZAp">
+          <node concept="37vLTw" id="4zmP_8vtn07" role="3cqZAk">
+            <ref role="3cqZAo" node="3972coxdH7J" resolve="boundToProperty" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="4zmP_8vtn08" role="1B3o_S" />
+      <node concept="3uibUv" id="4zmP_8vtn09" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+      </node>
+    </node>
+    <node concept="3clFb_" id="4zmP_8vtn0a" role="jymVt">
+      <property role="TrG5h" value="getResponsibleForSelectionType" />
+      <node concept="3clFbS" id="4zmP_8vtn0b" role="3clF47">
+        <node concept="3cpWs6" id="4zmP_8vtn0c" role="3cqZAp">
+          <node concept="37vLTw" id="4zmP_8vtn0d" role="3cqZAk">
+            <ref role="3cqZAo" node="3972coxdH7D" resolve="responsibleForSelectionType" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="4zmP_8vtn0e" role="1B3o_S" />
+      <node concept="3uibUv" id="4zmP_8vtn0f" role="3clF45">
+        <ref role="3uigEE" to="wyt6:~Class" resolve="Class" />
+      </node>
+    </node>
     <node concept="2tJIrI" id="nxkZWADbuJ" role="jymVt" />
     <node concept="3clFb_" id="276JbtCF_Al" role="jymVt">
       <property role="TrG5h" value="gcClear" />

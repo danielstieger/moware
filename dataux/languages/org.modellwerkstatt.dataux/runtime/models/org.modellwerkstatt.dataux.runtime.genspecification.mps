@@ -2419,7 +2419,7 @@
       <node concept="3uibUv" id="4LHv1lAdMNV" role="3clF45">
         <ref role="3uigEE" to="1e0c:7_LnCNXPtES" resolve="BasisCmdStart" />
       </node>
-      <node concept="3Tmbuc" id="nxkZWynsa4" role="1B3o_S" />
+      <node concept="3Tm1VV" id="4zmP_8vo1hB" role="1B3o_S" />
       <node concept="3clFbS" id="4LHv1lAdvoP" role="3clF47">
         <node concept="3clFbF" id="4LHv1lAdJYU" role="3cqZAp">
           <node concept="2ShNRf" id="4LHv1lAdJYW" role="3clFbG">
@@ -2817,6 +2817,42 @@
         </node>
         <node concept="3clFbH" id="7UdH_jFSQv9" role="3cqZAp" />
       </node>
+    </node>
+    <node concept="3clFb_" id="4zmP_8vo9Lt" role="jymVt">
+      <property role="TrG5h" value="isMultiExec" />
+      <node concept="3clFbS" id="4zmP_8vo9Lu" role="3clF47">
+        <node concept="3cpWs6" id="4zmP_8vo9Lv" role="3cqZAp">
+          <node concept="37vLTw" id="4zmP_8vo9Lw" role="3cqZAk">
+            <ref role="3cqZAo" node="4LHv1lAc1Ly" resolve="multiExec" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="4zmP_8vo9Lx" role="1B3o_S" />
+      <node concept="10P_77" id="4zmP_8vo9Ly" role="3clF45" />
+    </node>
+    <node concept="3clFb_" id="4zmP_8vo9Lz" role="jymVt">
+      <property role="TrG5h" value="isMultiGoOnWhenCanceled" />
+      <node concept="3clFbS" id="4zmP_8vo9L$" role="3clF47">
+        <node concept="3cpWs6" id="4zmP_8vo9L_" role="3cqZAp">
+          <node concept="37vLTw" id="4zmP_8vo9LA" role="3cqZAk">
+            <ref role="3cqZAo" node="4LHv1lAbGiU" resolve="multiGoOnWhenCanceled" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="4zmP_8vo9LB" role="1B3o_S" />
+      <node concept="10P_77" id="4zmP_8vo9LC" role="3clF45" />
+    </node>
+    <node concept="3clFb_" id="4zmP_8vo9LD" role="jymVt">
+      <property role="TrG5h" value="isMultiFastExecNoUi" />
+      <node concept="3clFbS" id="4zmP_8vo9LE" role="3clF47">
+        <node concept="3cpWs6" id="4zmP_8vo9LF" role="3cqZAp">
+          <node concept="37vLTw" id="4zmP_8vo9LG" role="3cqZAk">
+            <ref role="3cqZAo" node="4LHv1lAbH0R" resolve="multiFastExecNoUi" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="4zmP_8vo9LH" role="1B3o_S" />
+      <node concept="10P_77" id="4zmP_8vo9LI" role="3clF45" />
     </node>
     <node concept="2tJIrI" id="5O51mwRAlLE" role="jymVt" />
     <node concept="2tJIrI" id="7vN_sw193SZ" role="jymVt" />
@@ -8109,7 +8145,20 @@
       <node concept="3Tm1VV" id="3cyP3XzF6uo" role="1B3o_S" />
       <node concept="3clFbS" id="3cyP3XzF6up" role="3clF47" />
     </node>
-    <node concept="2tJIrI" id="3cyP3XzEWgd" role="jymVt" />
+    <node concept="3clFb_" id="4zmP_8vrrjW" role="jymVt">
+      <property role="TrG5h" value="getSelectionController" />
+      <node concept="3clFbS" id="4zmP_8vrrjX" role="3clF47">
+        <node concept="3cpWs6" id="4zmP_8vrrjY" role="3cqZAp">
+          <node concept="37vLTw" id="4zmP_8vrrjZ" role="3cqZAk">
+            <ref role="3cqZAo" node="1kThbup1$O8" resolve="selcrtl" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="4zmP_8vrrk0" role="1B3o_S" />
+      <node concept="3uibUv" id="4zmP_8vrrk1" role="3clF45">
+        <ref role="3uigEE" to="1e0c:4o3conyKwiW" resolve="ISelectionController" />
+      </node>
+    </node>
     <node concept="3clFb_" id="66LV1d6A7_y" role="jymVt">
       <property role="TrG5h" value="setTableSummaryLine" />
       <node concept="37vLTG" id="66LV1d6A7EZ" role="3clF46">
